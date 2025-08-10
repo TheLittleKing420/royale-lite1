@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{ margin:0; font-family: Arial, Helvetica, sans-serif; background:#071018; color:#e6eef8; -webkit-user-select:none; }
+#app{ display:flex; gap:8px; padding:8px; align-items:flex-start; justify-content:center; max-width:1000px; margin:0 auto; }
+#leftPane{ width:360px; }
+#rightPane{ width:320px; }
+.overlay{ position:fixed; left:0; top:0; right:0; bottom:0; background:rgba(0,0,0,0.75); display:flex; align-items:center; justify-content:center; z-index:9999; }
+.cardbox{ background:#0b1220; padding:12px; border-radius:8px; width:320px; }
+#gameCanvas{ background: linear-gradient(#6ea962,#4f8b4a); border-radius:8px; display:block; margin:0 auto; touch-action:none; }
+#hotbar{ display:flex; gap:6px; justify-content:center; margin-top:6px; }
+.cardbtn{ background:#fff; color:#000; padding:6px 8px; border-radius:6px; font-weight:bold; }
+#jizBar{ text-align:center; margin-top:6px; }
+#tabs{ display:flex; gap:6px; margin-bottom:6px; }
+.tabContent{ background:#081222; padding:8px; border-radius:6px; min-height:300px; }
+.chatBox{ height:480px; overflow:auto; background:rgba(255,255,255,0.03); padding:6px; border-radius:6px; display:flex; flex-direction:column; }
+.chatMsg{ margin:4px 0; padding:6px; background:rgba(255,255,255,0.04); border-radius:6px; }
+.chatUser{ font-weight:bold; margin-right:6px; }
+.smalltime{ font-size:10px; opacity:0.6; margin-left:6px; }

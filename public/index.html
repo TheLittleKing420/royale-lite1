@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Royale Lite - Phase1 Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="signinOverlay" class="overlay">
+    <div class="cardbox">
+      <h2>Sign In / Sign Up</h2>
+      <input id="username" placeholder="username" autocomplete="off" />
+      <input id="password" type="password" placeholder="password" autocomplete="off" />
+      <div>
+        <button id="signup">Sign Up</button>
+        <button id="signin">Sign In</button>
+      </div>
+      <div id="signinMsg"></div>
+    </div>
+  </div>
+
+  <div id="app">
+    <div id="leftPane">
+      <div id="battleArea">
+        <canvas id="gameCanvas" width="360" height="640"></canvas>
+        <div id="hotbar"></div>
+        <div id="jizBar">JIZ: <span id="jizCount">0</span>/9</div>
+      </div>
+    </div>
+    <div id="rightPane">
+      <div id="tabs">
+        <button class="tabBtn" data-tab="chat">Chat</button>
+        <button class="tabBtn" data-tab="devlog">Dev Log</button>
+      </div>
+      <div id="chat" class="tabContent">
+        <div id="chatBox" class="chatBox"></div>
+        <input id="chatInput" placeholder="Say something..." />
+      </div>
+      <div id="devlog" class="tabContent" style="display:none">
+        <h3>Dev Log</h3>
+        <p>Phase 1 demo.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
